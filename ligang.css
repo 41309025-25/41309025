@@ -1,0 +1,137 @@
+:root {
+  --brand-green: #4e8c73;
+  --brand-green-dark: #356652;
+  --brand-red: #d45d55;
+  --brand-red-dark: #b3463f;
+  --brand-bg: #fff5f5;
+}
+
+body {
+  font-family: "Microsoft JhengHei", "PingFang TC", sans-serif;
+  background-color: var(--brand-bg);
+  color: #2f3e46;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+/* 導覽列 */
+.navbar-custom {
+  background: linear-gradient(90deg, #3f7a62, #5da387);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.navbar-custom .navbar-brand {
+  font-weight: 800;
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+  color: #ffffff !important;
+}
+
+.navbar-custom .nav-link {
+  color: rgba(255, 255, 255, 0.9) !important;
+  font-weight: 600;
+  margin-left: 6px;
+  padding: 8px 14px !important;
+  border-radius: 50px;
+  transition: all 0.25s ease;
+}
+
+.navbar-custom .nav-link:hover,
+.navbar-custom .nav-link.active {
+  background-color: rgba(255, 255, 255, 0.25);
+  color: #ffffff !important;
+}
+
+/* 首頁主視覺 */
+.hero-banner {
+  background: linear-gradient(135deg, #4e8c73 0%, #68b094 55%, #d45d55 100%);
+  color: #ffffff;
+  padding: 85px 20px;
+  border-radius: 0 0 32px 32px;
+  box-shadow: 0 10px 25px rgba(78, 140, 115, 0.25);
+}
+
+/* 分頁頂部橫幅 */
+.page-banner {
+  background: linear-gradient(135deg, var(--brand-green), var(--brand-green-dark));
+  color: #ffffff;
+  padding: 48px 20px;
+  border-radius: 0 0 24px 24px;
+  margin-bottom: 36px;
+}
+
+.page-banner.banner-food {
+  background: linear-gradient(135deg, #d45d55, #e68a5c);
+}
+
+.page-banner.banner-att {
+  background: linear-gradient(135deg, #3b82a6, #4e8c73);
+}
+
+.page-banner.banner-fun {
+  background: linear-gradient(135deg, #52a37a, #8ac979);
+}
+
+.page-banner.banner-tra {
+  background: linear-gradient(135deg, #4a6fa5, #6998c9);
+}
+
+.page-banner.banner-me {
+  background: linear-gradient(135deg, #8c5e7c, #c97b84);
+}
+
+/* 卡片互動特效 */
+.feature-card {
+  border: none;
+  border-radius: 18px;
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  background-color: #ffffff;
+}
+
+.feature-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.12) !important;
+}
+
+.card-top-bar {
+  height: 8px;
+}
+
+.bar-green { background: linear-gradient(90deg, #4e8c73, #7bc4a4); }
+.bar-red { background: linear-gradient(90deg, #d45d55, #f0936f); }
+.bar-blue { background: linear-gradient(90deg, #3b82a6, #6ec1e4); }
+.bar-orange { background: linear-gradient(90deg, #e07a5f, #f2cc8f); }
+.bar-purple { background: linear-gradient(90deg, #8c5e7c, #d496a7); }
+
+/* 標籤與按鈕 */
+.btn-brand {
+  background-color: var(--brand-red);
+  color: #ffffff;
+  border-radius: 50px;
+  padding: 8px 22px;
+  font-weight: 600;
+  border: none;
+  transition: all 0.25s ease; /* 平滑變色動畫 */
+}
+
+/* 滑鼠移到按鈕上時的樣式 */
+.btn-brand:hover {
+  background-color: var(--brand-green); /* 滑鼠移上去從紅變綠 */
+  color: #ffffff;
+  transform: translateY(-2px); /* 微微浮起來 */
+  box-shadow: 0 4px 12px rgba(78, 140, 115, 0.35);
+}
+
+/* 頁尾 */
+footer {
+  background-color: #2f5445;
+  color: #e6f2ed;
+  padding: 22px 0;
+  margin-top: 60px;
+}

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>歷史 - 認識里港</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { font-family: "Microsoft JhengHei", sans-serif; background-color: #ffe8ec; color: #2f3e46; display: flex; flex-direction: column; min-height: 100vh; }
+    main { flex: 1; }
+    .navbar-custom { background: linear-gradient(90deg, #b8e0d2, #d6eadf); }
+    .navbar-custom .navbar-brand { color: #1f3a2f !important; font-weight: 800; }
+    .navbar-custom .nav-link { color: #1f3a2f !important; font-weight: 700; border-radius: 50px; padding: 8px 14px !important; }
+    .navbar-custom .nav-link:hover, .navbar-custom .nav-link.active { color: #d45d55 !important; background-color: rgba(255,255,255,0.6) !important; }
+    .page-banner { background: linear-gradient(135deg, #4e8c73, #356652); color: #fff; padding: 48px 20px; border-radius: 0 0 24px 24px; margin-bottom: 30px; }
+    .feature-card { border: none; border-radius: 18px; overflow: hidden; transition: transform 0.25s; background: #fff; }
+    .feature-card:hover { transform: translateY(-5px); }
+    .photo-box { width: 100%; height: 220px; object-fit: cover; }
+    .btn-nav { background-color: #d45d55; color: #fff; border-radius: 50px; padding: 8px 22px; font-weight: 600; border: none; transition: all 0.25s; }
+    .btn-nav:hover { background-color: #4e8c73; color: #fff; transform: translateY(-2px); }
+    footer { background-color: #2f5445; color: #e6f2ed; padding: 20px 0; margin-top: 50px; }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-custom">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">認識里港</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="story.html">歷史</a></li>
+          <li class="nav-item"><a class="nav-link" href="food.html">美食</a></li>
+          <li class="nav-item"><a class="nav-link" href="att.html">景點</a></li>
+          <li class="nav-item"><a class="nav-link" href="fun.html">玩樂</a></li>
+          <li class="nav-item"><a class="nav-link" href="tra.html">交通</a></li>
+          <li class="nav-item"><a class="nav-link" href="me.html">關於我們</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="page-banner text-center">
+    <div class="container"><h1 class="fw-bold">里港歷史</h1><p class="lead mb-0">回顧阿里港的開發起源與在地古蹟文化</p></div>
+  </section>
+
+  <main class="container">
+    <nav aria-label="breadcrumb" class="mb-4"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="index.html" class="text-success text-decoration-none">首頁</a></li><li class="breadcrumb-item active">歷史</li></ol></nav>
+
+    <div class="row g-4 mb-4">
+      <div class="col-md-4">
+        <div class="card feature-card shadow-sm h-100">
+          <img src="images/C20240530215211999.jpg" class="photo-box" alt="阿里港起源">
+          <div class="card-body p-4">
+            <span class="badge bg-success-subtle text-success mb-2">起源</span>
+            <h4 class="fw-bold mb-2">阿里港開墾史</h4>
+            <p class="text-muted mb-0">清康熙年間漢人移墾此地，因鄰近水運發達，日治時期（1920年）取末二字改名為「里港」。</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card feature-card shadow-sm h-100">
+          <img src="images/images (14).jpg" class="photo-box" alt="里港郵便所">
+          <div class="card-body p-4">
+            <span class="badge bg-success-subtle text-success mb-2">古蹟</span>
+            <h4 class="fw-bold mb-2">里港郵便所</h4>
+            <p class="text-muted mb-0">昭和時期的簡約街屋建築，見證早年郵政與通訊歷史，是珍貴的地方文化記憶。</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card feature-card shadow-sm h-100">
+
+          <img src="images/images (17).jpg" class="photo-box" alt="雙慈宮文物">
+          <div class="card-body p-4">
+            <span class="badge bg-success-subtle text-success mb-2">古蹟</span>
+            <h4 class="fw-bold mb-2">雙慈宮</h4>
+            <p class="text-muted mb-0">保存清代古匾、石碑與閩南式合院建築，是研究里港開發史的重要資產。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="bg-white rounded-4 shadow-sm p-4 text-center mt-5">
+      <div class="d-flex flex-wrap justify-content-center gap-2 mb-3">
+        <a href="index.html" class="btn btn-outline-success rounded-pill px-4 fw-bold">← 返回首頁</a>
+        <a href="food.html" class="btn btn-nav">下一頁：美食 →</a>
+      </div>
+      <div class="d-flex flex-wrap justify-content-center gap-2">
+        <a href="att.html" class="btn btn-sm btn-outline-info rounded-pill px-3">景點</a>
+        <a href="fun.html" class="btn btn-sm btn-outline-success rounded-pill px-3">玩樂</a>
+        <a href="tra.html" class="btn btn-sm btn-outline-primary rounded-pill px-3">交通</a>
+        <a href="me.html" class="btn btn-sm btn-outline-secondary rounded-pill px-3">關於我們</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="text-center"><p class="mb-0">&copy; 2026 認識里港 專題網站</p></footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

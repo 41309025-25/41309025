@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>關於我們 - 認識里港</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { font-family: "Microsoft JhengHei", sans-serif; background-color: #fff5f5; color: #2f3e46; display: flex; flex-direction: column; min-height: 100vh; }
+    main { flex: 1; }
+    .navbar-custom { background: linear-gradient(90deg, #3f7a62, #5da387); }
+    .navbar-custom .navbar-brand { font-weight: 800; color: #fff !important; }
+    .navbar-custom .nav-link { color: rgba(255,255,255,0.9) !important; font-weight: 600; border-radius: 50px; padding: 8px 14px !important; }
+    .navbar-custom .nav-link:hover, .navbar-custom .nav-link.active { background: rgba(255,255,255,0.25); color: #fff !important; }
+    .page-banner { background: linear-gradient(135deg, #8c5e7c, #c97b84); color: #fff; padding: 48px 20px; border-radius: 0 0 24px 24px; margin-bottom: 30px; }
+    .feature-card { border: none; border-radius: 18px; overflow: hidden; transition: transform 0.25s; background: #fff; }
+    .feature-card:hover { transform: translateY(-5px); }
+    .card-top-bar { height: 8px; background: linear-gradient(90deg, #8c5e7c, #d496a7); }
+    .btn-nav { background-color: #d45d55; color: #fff; border-radius: 50px; padding: 8px 20px; font-weight: 600; border: none; transition: all 0.25s; }
+    .btn-nav:hover { background-color: #4e8c73; color: #fff; transform: translateY(-2px); }
+    footer { background-color: #2f5445; color: #e6f2ed; padding: 20px 0; margin-top: 50px; }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-custom sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">認識里港</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="story.html">歷史</a></li>
+          <li class="nav-item"><a class="nav-link" href="food.html">美食</a></li>
+          <li class="nav-item"><a class="nav-link" href="att.html">景點</a></li>
+          <li class="nav-item"><a class="nav-link" href="fun.html">玩樂</a></li>
+          <li class="nav-item"><a class="nav-link" href="tra.html">交通</a></li>
+          <li class="nav-item"><a class="nav-link active" href="me.html">關於我們</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="page-banner text-center">
+    <div class="container">
+      <h1 class="fw-bold">關於我們</h1>
+      <p class="lead mb-0">專題製作心得與資料來源彙整</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <nav aria-label="breadcrumb" class="mb-4">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html" class="text-secondary text-decoration-none">首頁</a></li>
+        <li class="breadcrumb-item active">關於我們</li>
+      </ol>
+    </nav>
+
+    <div class="row g-4 mb-5">
+      <div class="col-md-6">
+        <div class="card feature-card shadow-sm h-100">
+          <div class="card-top-bar"></div>
+          <div class="card-body p-4">
+            <span class="badge bg-secondary-subtle text-secondary mb-2">Reflection</span>
+            <h3 class="fw-bold mb-3">心得</h3>
+            <p class="text-muted">在這次製作期末作業的過程中，我一開始覺得網頁設計很困難，到最後搭配著AI花了一點時間才做出來，也是有一點成就，謝謝老師這學期的課程我學到了很多，未來一定有機會會用到。&nbsp; &nbsp;</p>
+            <p class="text-muted mb-0">&nbsp;</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card feature-card shadow-sm h-100">
+          <div class="card-top-bar"></div>
+          <div class="card-body p-4">
+            <span class="badge bg-secondary-subtle text-secondary mb-2">References</span>
+            <h3 class="fw-bold mb-3">參考文獻</h3>
+            <ul class="text-muted mb-0">
+              <li>屏東縣里港鄉公所官方網站</li>
+              <li>文化部國家文化資產網</li>
+              <li>屏東縣政府交通旅遊處</li>
+              <li>維基百科：里港鄉條目</li>
+              <li>Gemini&nbsp;</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="bg-white rounded-4 shadow-sm p-4 text-center">
+      <div class="d-flex flex-wrap justify-content-center gap-2 mb-3">
+        <a href="tra.html" class="btn btn-outline-secondary rounded-pill px-4">← 上一頁：交通</a>
+        <a href="index.html" class="btn btn-nav">返回首頁 ⌂</a>
+      </div>
+      <div class="small text-muted mb-2">快速前往其他頁面：</div>
+      <div class="d-flex flex-wrap justify-content-center gap-2">
+        <a href="story.html" class="btn btn-sm btn-light rounded-pill">歷史</a>
+        <a href="food.html" class="btn btn-sm btn-light rounded-pill">美食</a>
+        <a href="att.html" class="btn btn-sm btn-light rounded-pill">景點</a>
+        <a href="fun.html" class="btn btn-sm btn-light rounded-pill">玩樂</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="text-center"><p class="mb-0">&copy; 2026 認識里港 專題網站</p></footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
